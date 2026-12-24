@@ -3,7 +3,7 @@
   "version": "0.22.42",
   "private": true,
   "scripts": {
-    "dev": "storybook dev -p 6006",
+    "dev": "storybook dev -p 6006 --host 127.0.0.1",
     "build": "storybook build",
     "preview-storybook": "serve storybook-static",
     "clean": "rm -rf .turbo && rm -rf node_modules"
@@ -34,6 +34,6 @@
     "storybook": "10.3.5",
     "storybook-addon-rtl": "^3.0.1",
     "typescript": "5.0.4",
-    "vite": "5.4.3"
+    "vite": "6.4.6"
   }
 }
